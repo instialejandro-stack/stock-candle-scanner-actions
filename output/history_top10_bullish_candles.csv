@@ -1,5 +1,15 @@
 rank,date,ticker,name,isin,market,trade_republic_status,open,close,high,low,body,body_pct,volume
+2,2026-11-23,MOS,Mosaic,,USA,Disponible,19.25,20.09,20.15,19.06,0.84,4.36,7179500
+3,2026-11-23,UNH,UnitedHealth,US91324P1021,USA,Disponible,322.3,336.08,336.96,319.13,13.78,4.28,12929900
+4,2026-11-23,VRTX,Vertex Pharmaceuticals,,USA,Disponible,519.97,538.54,540.75,517.7,18.57,3.57,1592600
+5,2026-11-23,MGM,MGM Resorts,,USA,Disponible,32.57,33.69,33.83,32.57,1.12,3.44,4437400
+6,2026-11-23,MRNA,Moderna,,USA,Disponible,205.3,212.08,212.66,202.291,6.78,3.3,8196800
+7,2026-11-23,CFR.SW,Richemont,,Switzerland,Disponible,168.9,174.4,175.7,168.8,5.5,3.26,587054
+8,2026-11-23,ADSK,Autodesk,,USA,Disponible,247.46,255.33,256.4,245.58,7.87,3.18,1888600
+9,2026-11-23,CSGP,CoStar Group,,USA,Disponible,29.32,30.2,30.28,29.32,0.88,3.0,4568000
+10,2026-11-23,CL,Colgate-Palmolive,,USA,Disponible,95.2,97.93,98.89,94.98,2.73,2.87,9951600
 1,2026-11-20,GPN,Global Payments,,USA,Disponible,84.01,91.83,95.5,83.33,7.82,9.31,9535900
+1,2026-11-20,HFG.DE,HelloFresh,,Germany,Disponible,2.92,3.06,3.06,2.901,0.14,4.79,1265261
 2,2026-11-20,VEEV,Veeva Systems,,USA,Disponible,259.25,266.22,268.96,259.25,6.97,2.69,1602200
 3,2026-11-20,CSGP,CoStar Group,,USA,Disponible,28.93,29.61,30.2,28.64,0.68,2.35,7831800
 4,2026-11-20,RBLX,Roblox,,USA,Disponible,45.76,46.72,48.579,45.25,0.96,2.1,16101100
