@@ -1,30 +1,30 @@
 # Informe de candidatas intradía
 
-Fecha de generación: 2026-11-24 06:13:13 WET
+Fecha de generación: 2026-11-25 04:58:26 WET
 
 ## Resumen
 
 - Acciones analizadas: 10
 - Alta prioridad: 0
-- Media prioridad: 2
+- Media prioridad: 3
 - Baja prioridad: 6
-- Descartar: 2
-- Mejor candidata: CFR.SW - Richemont - Score 62.22 - Clasificación Media prioridad
+- Descartar: 1
+- Mejor candidata: CSGP - CoStar Group - Score 66.0 - Clasificación Media prioridad
 - Revisión de noticias: Pendiente revisión manual
 - Disponibilidad Trade Republic: pendiente de validación manual salvo valores marcados como Disponible
 
-|   rank | ticker   | name                   | market      | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                                    |
-|-------:|:---------|:-----------------------|:------------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:-----------------------------------------------------------------------------------------|
-|      1 | CFR.SW   | Richemont              | Switzerland | Disponible              |       3.26 |              0.58 |        0.26 |      3.8  |             0.81 | N/A       |   62.22 | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
-|      2 | MGM      | MGM Resorts            | USA         | Disponible              |       3.44 |              0.76 |        1.38 |      3.19 |             0.89 | -0.56     |   61    | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos.                    |
-|      3 | HFG.DE   | HelloFresh             | Germany     | Disponible              |       4.79 |              1.22 |        2.1  |      6.64 |             1    | N/A       |   58.89 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos. gap no disponible.                         |
-|      4 | CL       | Colgate-Palmolive      | USA         | Disponible              |       2.87 |              1.72 |       -3.03 |      2.42 |             0.75 | N/A       |   54.44 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. gap no disponible.                                                  |
-|      5 | UNH      | UnitedHealth           | USA         | Disponible              |       4.28 |              1.79 |      -18.43 |      5.05 |             0.95 | N/A       |   53.33 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos. gap no disponible.                         |
-|      6 | MOS      | Mosaic                 | USA         | Disponible              |       4.36 |              0.72 |       -5.37 |      5.99 |             0.94 | N/A       |   47.78 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
-|      7 | ADSK     | Autodesk               | USA         | Disponible              |       3.18 |              0.95 |       -3.84 |      3.77 |             0.9  | N/A       |   47.78 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
-|      8 | VRTX     | Vertex Pharmaceuticals | USA         | Disponible              |       3.57 |              1    |        0.14 |      2.85 |             0.9  | -0.66     |   47    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos.                    |
-|      9 | MRNA     | Moderna                | USA         | Disponible              |       3.3  |              0.8  |       -1.48 |      8.99 |             0.94 | N/A       |   42.22 | Descartar        | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
-|     10 | CSGP     | CoStar Group           | USA         | Disponible              |       3    |              0.77 |       -3.33 |      4.4  |             0.92 | N/A       |   42.22 | Descartar        | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|   rank | ticker   | name                        | market      | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                                    |
+|-------:|:---------|:----------------------------|:------------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:-----------------------------------------------------------------------------------------|
+|      1 | CSGP     | CoStar Group                | USA         | Disponible              |       8.08 |              1    |        6.7  |      4.17 |             0.89 | -0.7      |   66    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos.                    |
+|      2 | PINS     | Pinterest                   | USA         | Disponible              |       8.38 |              1.81 |        2.38 |      4.92 |             0.6  | N/A       |   63.33 | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. gap no disponible.                                                  |
+|      3 | MRNA     | Moderna                     | USA         | Disponible              |       6.65 |              0.95 |        9.95 |      7.99 |             0.85 | N/A       |   61.11 | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      4 | BESI.AS  | BE Semiconductor Industries | Netherlands | Disponible              |       5.16 |              1.27 |        3.38 |      5.24 |             0.76 | -8.79     |   57    | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista.                                                                     |
+|      5 | CRM      | Salesforce                  | USA         | Disponible              |       5.1  |              1.14 |       -0.65 |      4.41 |             0.86 | N/A       |   55.56 | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos. gap no disponible.                         |
+|      6 | BSX      | Boston Scientific           | USA         | Disponible              |       5.3  |              0.87 |        2.58 |      3.64 |             0.82 | N/A       |   55.56 | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      7 | WLN.PA   | Worldline                   | France      | Disponible              |       8.87 |              1.49 |      -19.96 |      8.26 |             1    | 0.55      |   50    | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                                            |
+|      8 | AXON     | Axon Enterprise             | USA         | Disponible              |       5.11 |              0.98 |        6.94 |      8.51 |             0.73 | -0.74     |   50    | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil.                                             |
+|      9 | NKE      | Nike                        | USA         | Disponible              |       4.84 |              1.2  |       -0.28 |      4.88 |             0.83 | N/A       |   47.78 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos. gap no disponible.                         |
+|     10 | ASML.AS  | ASML                        | Netherlands | Disponible              |       5.26 |              1.14 |       -2.63 |      6.02 |             0.73 | -5.58     |   42    | Descartar        | Pendiente revisión manual | fuerte vela alcista.                                                                     |
 
 ## Revisión manual antes de operar
 
