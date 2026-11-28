@@ -1,30 +1,30 @@
 # Informe de candidatas intradía
 
-Fecha de generación: 2026-11-27 04:23:43 WET
+Fecha de generación: 2026-11-28 04:03:37 WET
 
 ## Resumen
 
 - Acciones analizadas: 10
 - Alta prioridad: 0
-- Media prioridad: 5
+- Media prioridad: 4
 - Baja prioridad: 5
-- Descartar: 0
-- Mejor candidata: AXON - Axon Enterprise - Score 72.22 - Clasificación Media prioridad
+- Descartar: 1
+- Mejor candidata: ZAL.DE - Zalando - Score 68.0 - Clasificación Media prioridad
 - Revisión de noticias: Pendiente revisión manual
 - Disponibilidad Trade Republic: pendiente de validación manual salvo valores marcados como Disponible
 
-|   rank | ticker   | name                       | market   | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                                     |
-|-------:|:---------|:---------------------------|:---------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:------------------------------------------------------------------------------------------|
-|      1 | AXON     | Axon Enterprise            | USA      | Disponible              |      10.43 |              1.08 |       14.09 |      7.43 |             0.91 | N/A       |   72.22 | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos. gap no disponible.                          |
-|      2 | DE       | Deere & Company            | USA      | Disponible              |       9.02 |              1.69 |       -0.58 |      3.8  |             0.91 | 0.66      |   70    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                                             |
-|      3 | DELL     | Dell Technologies          | USA      | Disponible              |      11.02 |              2.58 |       -5.13 |     12.97 |             0.97 | 1.99      |   67    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. volumen relativo alto. cierre cerca de maximos. volatilidad elevada. |
-|      4 | PINS     | Pinterest                  | USA      | Disponible              |       8.48 |              1.4  |       11.42 |      4.65 |             0.93 | -1.01     |   63    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                                             |
-|      5 | TXN      | Texas Instruments          | USA      | Disponible              |       8.25 |              1.09 |       -7.61 |      6.95 |             0.99 | 0.67      |   60    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                                             |
-|      6 | HPE      | Hewlett Packard Enterprise | USA      | Disponible              |       8.88 |              1.45 |      -10.83 |     10.22 |             0.99 | 0.73      |   55    | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                                             |
-|      7 | MSTR     | MicroStrategy              | USA      | Disponible              |       7.63 |              1.42 |      -11.47 |     10.1  |             0.9  | 2.78      |   55    | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                                             |
-|      8 | SMCI     | Super Micro Computer       | USA      | Disponible              |       9.39 |              0.88 |       -4.35 |     10.84 |             0.98 | 1.59      |   50    | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos.                     |
-|      9 | KLAC     | KLA                        | USA      | Disponible              |       7.24 |              0.9  |       -7.37 |      8.78 |             0.99 | 1.1       |   50    | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos.                     |
-|     10 | ENPH     | Enphase Energy             | USA      | Disponible              |       6.97 |              0.79 |       -7.94 |      8.54 |             0.81 | 1.15      |   50    | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos.                     |
+|   rank | ticker   | name                        | market         | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                                    |
+|-------:|:---------|:----------------------------|:---------------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:-----------------------------------------------------------------------------------------|
+|      1 | ZAL.DE   | Zalando                     | Germany        | Disponible              |       3.27 |              0.66 |        1.77 |      3.16 |             0.83 | 1.7       |   68    | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos.                    |
+|      2 | STLAM.MI | Stellantis                  | Italy          | Disponible              |       5.59 |              1.12 |        8.64 |      4.7  |             0.85 | 1.52      |   65    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                                            |
+|      3 | LSEG.L   | London Stock Exchange Group | United Kingdom | Disponible              |       3.79 |              1    |        7.78 |      1.89 |             1    | 1.5       |   65    | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos.                                            |
+|      4 | HPQ      | HP                          | USA            | Disponible              |       3.54 |              0.79 |       15.56 |      4.02 |             0.86 | -0.9      |   61    | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos.                    |
+|      5 | LVS      | Las Vegas Sands             | USA            | Disponible              |       3.31 |              0.62 |        4.63 |      2.46 |             0.8  | N/A       |   56.67 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. gap no disponible.                          |
+|      6 | QCOM     | Qualcomm                    | USA            | Disponible              |       3.39 |              0.62 |       10.65 |      5.67 |             0.89 | N/A       |   56.67 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      7 | LYFT     | Lyft                        | USA            | Disponible              |       4.05 |              0.62 |        5.56 |      5    |             0.77 | N/A       |   55.56 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. gap no disponible.                          |
+|      8 | VRTX     | Vertex Pharmaceuticals      | USA            | Disponible              |       3.32 |              1.29 |        2.67 |      3.53 |             0.97 | N/A       |   53.33 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos. gap no disponible.                         |
+|      9 | ALO.PA   | Alstom                      | France         | Disponible              |       4.69 |              0.73 |       -1.12 |      5.26 |             0.9  | 0.73      |   48    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos.                    |
+|     10 | STX      | Seagate Technology          | USA            | Disponible              |       3.95 |              0.48 |       -2.25 |      9.48 |             0.99 | -0.51     |   36    | Descartar        | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos.                    |
 
 ## Revisión manual antes de operar
 
