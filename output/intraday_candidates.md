@@ -1,30 +1,30 @@
 # Informe de candidatas intradía
 
-Fecha de generación: 2026-12-01 11:02:28 WET
+Fecha de generación: 2026-12-02 17:40:36 WET
 
 ## Resumen
 
 - Acciones analizadas: 10
 - Alta prioridad: 1
-- Media prioridad: 4
-- Baja prioridad: 4
+- Media prioridad: 2
+- Baja prioridad: 6
 - Descartar: 1
-- Mejor candidata: GOOGL - Alphabet - Score 78.0 - Clasificación Alta prioridad
+- Mejor candidata: OKTA - Okta - Score 75.56 - Clasificación Alta prioridad
 - Revisión de noticias: Pendiente revisión manual
 - Disponibilidad Trade Republic: pendiente de validación manual salvo valores marcados como Disponible
 
-|   rank | ticker   | name                       | market   | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                                    |
-|-------:|:---------|:---------------------------|:---------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:-----------------------------------------------------------------------------------------|
-|      1 | GOOGL    | Alphabet                   | USA      | Disponible              |       6    |              1.77 |       11.26 |      4.21 |             0.95 | 0.5       |   78    | Alta prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                                            |
-|      2 | SNOW     | Snowflake                  | USA      | Disponible              |       3.63 |              2.24 |       14.28 |      5.56 |             0.69 | 0.89      |   70    | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. volumen relativo alto.                                              |
-|      3 | EL       | Estee Lauder               | USA      | Disponible              |       2.66 |              1.38 |       15.56 |      3.49 |             0.93 | N/A       |   70    | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos. gap no disponible.                         |
-|      4 | FTNT     | Fortinet                   | USA      | Disponible              |       2.85 |              1.14 |       15.94 |      4.61 |             0.72 | N/A       |   66.67 | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. gap no disponible.                                                  |
-|      5 | CRWD     | CrowdStrike                | USA      | Disponible              |       5.67 |              1.46 |        2.53 |      6.54 |             0.94 | -1.48     |   63    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                                            |
-|      6 | STX      | Seagate Technology         | USA      | Disponible              |       3.93 |              1.17 |       23.32 |      8.63 |             0.91 | 2.74      |   58    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos.                                            |
-|      7 | HPE      | Hewlett Packard Enterprise | USA      | Disponible              |       3.26 |              1.46 |        9.14 |      8.92 |             0.67 | 2.13      |   50    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista.                                                                     |
-|      8 | NVDA     | Nvidia                     | USA      | Disponible              |       3.55 |              0.78 |       21.52 |      9.6  |             0.86 | 3.46      |   48    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos.                    |
-|      9 | ALO.PA   | Alstom                     | France   | Disponible              |       3.09 |              0.13 |        5.69 |      5    |             0.96 | N/A       |   47.78 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
-|     10 | TIT.MI   | Telecom Italia             | Italy    | Disponible              |       2.87 |              0.59 |        3.91 |      3.01 |             0.68 | N/A       |   44.44 | Descartar        | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. gap no disponible.                          |
+|   rank | ticker   | name                 | market   | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                                    |
+|-------:|:---------|:---------------------|:---------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:-----------------------------------------------------------------------------------------|
+|      1 | OKTA     | Okta                 | USA      | Disponible              |       5.08 |              1.32 |        7.74 |      7.25 |             0.94 | N/A       |   75.56 | Alta prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos. gap no disponible.                         |
+|      2 | AIR.PA   | Airbus               | France   | Disponible              |       4.96 |              1.57 |        6.63 |      2.86 |             1    | N/A       |   65.56 | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos. gap no disponible.                         |
+|      3 | MRNA     | Moderna              | USA      | Disponible              |       5.95 |              0.51 |       11.14 |      6.37 |             0.67 | N/A       |   63.33 | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. gap no disponible.                          |
+|      4 | EN.PA    | Bouygues             | France   | Disponible              |       3.46 |              1.3  |        7.96 |      1.59 |             0.84 | N/A       |   55.56 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos. gap no disponible.                         |
+|      5 | HOOD     | Robinhood Markets    | USA      | Disponible              |       4.03 |              0.43 |       15.14 |      6.44 |             0.98 | N/A       |   53.33 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      6 | MTX.DE   | MTU Aero Engines     | Germany  | Disponible              |       5.11 |              1.36 |        1.69 |      3.33 |             1    | N/A       |   50    | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos. gap no disponible.                         |
+|      7 | STX      | Seagate Technology   | USA      | Disponible              |       3.46 |              0.29 |       23.78 |      7.93 |             0.54 | N/A       |   50    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. gap no disponible.                          |
+|      8 | DELL     | Dell Technologies    | USA      | Disponible              |       4.49 |              0.31 |       20.6  |      9.79 |             0.82 | N/A       |   47.78 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      9 | CEG      | Constellation Energy | USA      | Disponible              |       4.36 |              0.28 |        7.2  |      4.65 |             1    | N/A       |   47.78 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|     10 | MU       | Micron Technology    | USA      | Disponible              |       3.47 |              0.54 |       17.18 |      9    |             0.54 | N/A       |   41.11 | Descartar        | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. gap no disponible.                          |
 
 ## Revisión manual antes de operar
 
