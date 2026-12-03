@@ -1,30 +1,30 @@
 # Informe de candidatas intradía
 
-Fecha de generación: 2026-12-02 17:40:36 WET
+Fecha de generación: 2026-12-03 21:40:19 WET
 
 ## Resumen
 
 - Acciones analizadas: 10
 - Alta prioridad: 1
-- Media prioridad: 2
-- Baja prioridad: 6
-- Descartar: 1
-- Mejor candidata: OKTA - Okta - Score 75.56 - Clasificación Alta prioridad
+- Media prioridad: 5
+- Baja prioridad: 4
+- Descartar: 0
+- Mejor candidata: TOST - Toast - Score 77.78 - Clasificación Alta prioridad
 - Revisión de noticias: Pendiente revisión manual
 - Disponibilidad Trade Republic: pendiente de validación manual salvo valores marcados como Disponible
 
-|   rank | ticker   | name                 | market   | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                                    |
-|-------:|:---------|:---------------------|:---------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:-----------------------------------------------------------------------------------------|
-|      1 | OKTA     | Okta                 | USA      | Disponible              |       5.08 |              1.32 |        7.74 |      7.25 |             0.94 | N/A       |   75.56 | Alta prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos. gap no disponible.                         |
-|      2 | AIR.PA   | Airbus               | France   | Disponible              |       4.96 |              1.57 |        6.63 |      2.86 |             1    | N/A       |   65.56 | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos. gap no disponible.                         |
-|      3 | MRNA     | Moderna              | USA      | Disponible              |       5.95 |              0.51 |       11.14 |      6.37 |             0.67 | N/A       |   63.33 | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. gap no disponible.                          |
-|      4 | EN.PA    | Bouygues             | France   | Disponible              |       3.46 |              1.3  |        7.96 |      1.59 |             0.84 | N/A       |   55.56 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos. gap no disponible.                         |
-|      5 | HOOD     | Robinhood Markets    | USA      | Disponible              |       4.03 |              0.43 |       15.14 |      6.44 |             0.98 | N/A       |   53.33 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
-|      6 | MTX.DE   | MTU Aero Engines     | Germany  | Disponible              |       5.11 |              1.36 |        1.69 |      3.33 |             1    | N/A       |   50    | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos. gap no disponible.                         |
-|      7 | STX      | Seagate Technology   | USA      | Disponible              |       3.46 |              0.29 |       23.78 |      7.93 |             0.54 | N/A       |   50    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. gap no disponible.                          |
-|      8 | DELL     | Dell Technologies    | USA      | Disponible              |       4.49 |              0.31 |       20.6  |      9.79 |             0.82 | N/A       |   47.78 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
-|      9 | CEG      | Constellation Energy | USA      | Disponible              |       4.36 |              0.28 |        7.2  |      4.65 |             1    | N/A       |   47.78 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
-|     10 | MU       | Micron Technology    | USA      | Disponible              |       3.47 |              0.54 |       17.18 |      9    |             0.54 | N/A       |   41.11 | Descartar        | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. gap no disponible.                          |
+|   rank | ticker   | name                   | market   | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                                    |
+|-------:|:---------|:-----------------------|:---------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:-----------------------------------------------------------------------------------------|
+|      1 | TOST     | Toast                  | USA      | Disponible              |       5.57 |              1.33 |        5.7  |      4.4  |             0.97 | N/A       |   77.78 | Alta prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos. gap no disponible.                         |
+|      2 | NXPI     | NXP Semiconductors     | USA      | Disponible              |       8.87 |              0.93 |       18.05 |      5.39 |             0.99 | -1.69     |   68    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos.                    |
+|      3 | DG       | Dollar General         | USA      | Disponible              |       5.77 |              2.1  |       -3.77 |      3.33 |             0.92 | -1.37     |   68    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. volumen relativo alto. cierre cerca de maximos.                     |
+|      4 | CRM      | Salesforce             | USA      | Disponible              |       6.05 |              2.88 |       -7.27 |      5.21 |             0.98 | N/A       |   66.67 | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. volumen relativo alto. cierre cerca de maximos. gap no disponible.  |
+|      5 | ACN      | Accenture              | USA      | Disponible              |       7.72 |              1.35 |        3.83 |      4.05 |             0.99 | -1.68     |   63    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                                            |
+|      6 | MCHP     | Microchip Technology   | USA      | Disponible              |       6    |              0.79 |       15.91 |      5.66 |             0.97 | N/A       |   61.11 | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      7 | HO.PA    | Thales                 | France   | Disponible              |       4.69 |              1.97 |       10.65 |      2.36 |             0.72 | N/A       |   56.67 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. gap no disponible.                                                  |
+|      8 | AMD      | Advanced Micro Devices | USA      | Disponible              |       5.44 |              0.62 |       20.79 |      8.86 |             0.92 | N/A       |   55.56 | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      9 | KLAC     | KLA                    | USA      | Disponible              |       4.22 |              0.58 |       14.97 |      7.14 |             0.71 | N/A       |   55.56 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. gap no disponible.                          |
+|     10 | LRCX     | Lam Research           | USA      | Disponible              |       4.78 |              0.76 |       14.02 |      7.81 |             0.77 | 0.61      |   50    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil.                                             |
 
 ## Revisión manual antes de operar
 
