@@ -1,30 +1,30 @@
 # Informe de candidatas intradía
 
-Fecha de generación: 2026-12-05 03:44:37 WET
+Fecha de generación: 2026-12-08 07:48:15 WET
 
 ## Resumen
 
 - Acciones analizadas: 10
-- Alta prioridad: 3
-- Media prioridad: 3
-- Baja prioridad: 4
-- Descartar: 0
-- Mejor candidata: IOT - Samsara - Score 81.11 - Clasificación Alta prioridad
+- Alta prioridad: 0
+- Media prioridad: 2
+- Baja prioridad: 6
+- Descartar: 2
+- Mejor candidata: DASH - DoorDash - Score 64.44 - Clasificación Media prioridad
 - Revisión de noticias: Pendiente revisión manual
 - Disponibilidad Trade Republic: pendiente de validación manual salvo valores marcados como Disponible
 
-|   rank | ticker   | name                 | market         | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                                                                |
-|-------:|:---------|:---------------------|:---------------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:---------------------------------------------------------------------------------------------------------------------|
-|      1 | IOT      | Samsara              | USA            | Disponible              |       3.79 |              2.93 |        7.23 |      5.6  |             0.87 | N/A       |   81.11 | Alta prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo alto. cierre cerca de maximos. gap no disponible.                              |
-|      2 | VEEV     | Veeva Systems        | USA            | Disponible              |      12.7  |              1.82 |        1.15 |      4.26 |             0.97 | N/A       |   77.78 | Alta prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos. gap no disponible.                                                     |
-|      3 | FTNT     | Fortinet             | USA            | Disponible              |       4.14 |              1.76 |       27.8  |      4.69 |             0.9  | N/A       |   75.56 | Alta prioridad   | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos. gap no disponible.                                                     |
-|      4 | LDO.MI   | Leonardo             | Italy          | Disponible              |       3.21 |              2.15 |        9.28 |      2.79 |             0.72 | N/A       |   73.33 | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. volumen relativo alto. gap no disponible.                                                       |
-|      5 | RBLX     | Roblox               | USA            | Disponible              |       4.09 |              1.16 |        4.11 |      5.89 |             0.94 | -0.94     |   66    | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos.                                                                        |
-|      6 | HO.PA    | Thales               | France         | Disponible              |       4.69 |              1.97 |       10.65 |      2.36 |             0.72 | 0.62      |   61    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. Score alto, pero clasificacion limitada a Baja prioridad por volumen medio inferior a 300.000.. |
-|      7 | RR.L     | Rolls-Royce Holdings | United Kingdom | Disponible              |       3.1  |              0.67 |       10.06 |      3.2  |             0.94 | -1.29     |   61    | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos.                                                |
-|      8 | COO      | Cooper Companies     | USA            | Disponible              |       3.46 |              1.59 |       -1.96 |      3.36 |             0.99 | N/A       |   58.89 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos. gap no disponible.                                                     |
-|      9 | F        | Ford Motor           | USA            | Disponible              |       3.72 |              1.52 |       -2.84 |      3.57 |             1    | N/A       |   58.89 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos. gap no disponible.                                                     |
-|     10 | SNOW     | Snowflake            | USA            | Disponible              |       4.35 |              1.29 |        6.12 |      5.94 |             0.64 | -1.83     |   58    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista.                                                                                                 |
+|   rank | ticker   | name            | market         | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                                    |
+|-------:|:---------|:----------------|:---------------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:-----------------------------------------------------------------------------------------|
+|      1 | DASH     | DoorDash        | USA            | Disponible              |       4.96 |              0.99 |        7.42 |      4.23 |             0.89 | N/A       |   64.44 | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      2 | AXON     | Axon Enterprise | USA            | Disponible              |       3.65 |              0.83 |        3.82 |      5.76 |             0.72 | N/A       |   61.11 | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. gap no disponible.                          |
+|      3 | MRNA     | Moderna         | USA            | Disponible              |       4.08 |              0.59 |        5.98 |      6.54 |             0.97 | N/A       |   58.89 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      4 | COIN     | Coinbase        | USA            | Disponible              |       8.6  |              1.52 |       -5.16 |      7.91 |             0.91 | -0.56     |   58    | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                                            |
+|      5 | IFX.DE   | Infineon        | Germany        | Disponible              |       3.45 |              0.71 |        8.14 |      5.54 |             1    | -3.48     |   53    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos.                    |
+|      6 | AAL.L    | Anglo American  | United Kingdom | Disponible              |       4.78 |              0.55 |        6.57 |      4.01 |             0.94 | -1.13     |   51    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos.                    |
+|      7 | RIO.L    | Rio Tinto       | United Kingdom | Disponible              |       3    |              0.9  |        6.4  |      2.84 |             0.87 | -0.65     |   50    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos.                    |
+|      8 | ASML.AS  | ASML            | Netherlands    | Disponible              |       3.12 |              1.09 |        3.09 |      5.58 |             0.62 | -1.0      |   48    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista.                                                                     |
+|      9 | WLN.PA   | Worldline       | France         | Disponible              |       4.01 |              0.91 |       -2.15 |      6.7  |             1    | 4.68      |   43    | Descartar        | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos.                    |
+|     10 | SREN.SW  | Swiss Re        | Switzerland    | Disponible              |       3.02 |              1.28 |       -4.93 |      2.23 |             1    | N/A       |   37.78 | Descartar        | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos. gap no disponible.                         |
 
 ## Revisión manual antes de operar
 
