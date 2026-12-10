@@ -1,30 +1,30 @@
 # Informe de candidatas intradía
 
-Fecha de generación: 2026-12-09 06:55:38 WET
+Fecha de generación: 2026-12-10 10:35:46 WET
 
 ## Resumen
 
 - Acciones analizadas: 10
-- Alta prioridad: 3
-- Media prioridad: 4
-- Baja prioridad: 2
-- Descartar: 1
-- Mejor candidata: FTNT - Fortinet - Score 83.33 - Clasificación Alta prioridad
+- Alta prioridad: 1
+- Media prioridad: 2
+- Baja prioridad: 7
+- Descartar: 0
+- Mejor candidata: CMG - Chipotle Mexican Grill - Score 78.89 - Clasificación Alta prioridad
 - Revisión de noticias: Pendiente revisión manual
 - Disponibilidad Trade Republic: pendiente de validación manual salvo valores marcados como Disponible
 
-|   rank | ticker   | name                       | market   | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                                    |
-|-------:|:---------|:---------------------------|:---------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:-----------------------------------------------------------------------------------------|
-|      1 | FTNT     | Fortinet                   | USA      | Disponible              |       8.64 |              1.83 |       26.85 |      5.46 |             0.89 | N/A       |   83.33 | Alta prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos. gap no disponible.                         |
-|      2 | APP      | AppLovin                   | USA      | Disponible              |       9.44 |              2.26 |        1.3  |      6.51 |             0.94 | -0.83     |   83    | Alta prioridad   | Pendiente revisión manual | fuerte vela alcista. volumen relativo alto. cierre cerca de maximos.                     |
-|      3 | RBLX     | Roblox                     | USA      | Disponible              |       5.21 |              1.77 |       17.92 |      5.76 |             0.8  | N/A       |   80    | Alta prioridad   | Pendiente revisión manual | fuerte vela alcista. gap no disponible.                                                  |
-|      4 | CDNS     | Cadence Design Systems     | USA      | Disponible              |       5.23 |              1.31 |       -1.64 |      4.68 |             0.99 | 1.87      |   65    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                                            |
-|      5 | CSCO     | Cisco Systems              | USA      | Disponible              |       4.49 |              1.42 |       15.08 |      3.95 |             0.67 | N/A       |   64.44 | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. gap no disponible.                                                  |
-|      6 | TTD      | The Trade Desk             | USA      | Disponible              |       8.4  |              0.83 |        3.79 |      6.44 |             0.99 | -0.93     |   63    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos.                    |
-|      7 | OKTA     | Okta                       | USA      | Disponible              |       6.35 |              1.19 |        8.33 |      8.7  |             0.6  | -1.04     |   60    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista.                                                                     |
-|      8 | HPE      | Hewlett Packard Enterprise | USA      | Disponible              |       5.78 |              0.93 |        1.09 |      7.89 |             0.88 | N/A       |   55.56 | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
-|      9 | WLN.PA   | Worldline                  | France   | Disponible              |       6.55 |              0.94 |        3.49 |      6.74 |             0.71 | -2.02     |   50    | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil.                                             |
-|     10 | MELI     | MercadoLibre               | USA      | Disponible              |       4.35 |              0.85 |       -4.64 |      3.62 |             0.96 | N/A       |   42.22 | Descartar        | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|   rank | ticker   | name                   | market   | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                 |
+|-------:|:---------|:-----------------------|:---------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:----------------------------------------------------------------------|
+|      1 | CMG      | Chipotle Mexican Grill | USA      | Disponible              |       5.13 |              1.55 |        7.34 |      2.79 |             1    | N/A       |   78.89 | Alta prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos. gap no disponible.      |
+|      2 | MU       | Micron Technology      | USA      | Disponible              |      11.2  |              1.36 |        2.72 |      9.35 |             0.99 | -2.05     |   68    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                         |
+|      3 | LULU     | Lululemon Athletica    | USA      | Disponible              |       7.11 |              3.38 |       -4.11 |      4.66 |             0.99 | -0.96     |   68    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. volumen relativo alto. cierre cerca de maximos.  |
+|      4 | CNC      | Centene                | USA      | Disponible              |       5.23 |              1.31 |       -0.45 |      4.47 |             0.95 | -1.1      |   58    | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                         |
+|      5 | UAL      | United Airlines        | USA      | Disponible              |       5.6  |              1.25 |       -0.63 |      4.29 |             0.95 | N/A       |   55.56 | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos. gap no disponible.      |
+|      6 | STX      | Seagate Technology     | USA      | Disponible              |       5.47 |              0.62 |       -6.83 |      9.09 |             0.98 | -2.97     |   53    | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos. |
+|      7 | INTC     | Intel                  | USA      | Disponible              |       5.19 |              0.75 |       -4.88 |      7.76 |             0.98 | -2.64     |   53    | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos. |
+|      8 | SMCI     | Super Micro Computer   | USA      | Disponible              |       5.34 |              0.82 |       -6.68 |      8.63 |             0.87 | -1.17     |   48    | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos. |
+|      9 | AMD      | Advanced Micro Devices | USA      | Disponible              |       5.29 |              0.62 |       -4.35 |      9.25 |             0.98 | -1.84     |   48    | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos. |
+|     10 | HOOD     | Robinhood Markets      | USA      | Disponible              |       4.94 |              1.19 |       -1.42 |      6.39 |             0.96 | -3.19     |   48    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos.                         |
 
 ## Revisión manual antes de operar
 
