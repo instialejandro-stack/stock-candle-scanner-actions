@@ -1,30 +1,30 @@
 # Informe de candidatas intradía
 
-Fecha de generación: 2026-12-10 10:35:46 WET
+Fecha de generación: 2026-12-11 11:40:12 WET
 
 ## Resumen
 
 - Acciones analizadas: 10
-- Alta prioridad: 1
-- Media prioridad: 2
-- Baja prioridad: 7
-- Descartar: 0
-- Mejor candidata: CMG - Chipotle Mexican Grill - Score 78.89 - Clasificación Alta prioridad
+- Alta prioridad: 0
+- Media prioridad: 0
+- Baja prioridad: 8
+- Descartar: 2
+- Mejor candidata: AMP.MI - Amplifon - Score 58.89 - Clasificación Baja prioridad
 - Revisión de noticias: Pendiente revisión manual
 - Disponibilidad Trade Republic: pendiente de validación manual salvo valores marcados como Disponible
 
-|   rank | ticker   | name                   | market   | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                 |
-|-------:|:---------|:-----------------------|:---------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:----------------------------------------------------------------------|
-|      1 | CMG      | Chipotle Mexican Grill | USA      | Disponible              |       5.13 |              1.55 |        7.34 |      2.79 |             1    | N/A       |   78.89 | Alta prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos. gap no disponible.      |
-|      2 | MU       | Micron Technology      | USA      | Disponible              |      11.2  |              1.36 |        2.72 |      9.35 |             0.99 | -2.05     |   68    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                         |
-|      3 | LULU     | Lululemon Athletica    | USA      | Disponible              |       7.11 |              3.38 |       -4.11 |      4.66 |             0.99 | -0.96     |   68    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. volumen relativo alto. cierre cerca de maximos.  |
-|      4 | CNC      | Centene                | USA      | Disponible              |       5.23 |              1.31 |       -0.45 |      4.47 |             0.95 | -1.1      |   58    | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                         |
-|      5 | UAL      | United Airlines        | USA      | Disponible              |       5.6  |              1.25 |       -0.63 |      4.29 |             0.95 | N/A       |   55.56 | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos. gap no disponible.      |
-|      6 | STX      | Seagate Technology     | USA      | Disponible              |       5.47 |              0.62 |       -6.83 |      9.09 |             0.98 | -2.97     |   53    | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos. |
-|      7 | INTC     | Intel                  | USA      | Disponible              |       5.19 |              0.75 |       -4.88 |      7.76 |             0.98 | -2.64     |   53    | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos. |
-|      8 | SMCI     | Super Micro Computer   | USA      | Disponible              |       5.34 |              0.82 |       -6.68 |      8.63 |             0.87 | -1.17     |   48    | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos. |
-|      9 | AMD      | Advanced Micro Devices | USA      | Disponible              |       5.29 |              0.62 |       -4.35 |      9.25 |             0.98 | -1.84     |   48    | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos. |
-|     10 | HOOD     | Robinhood Markets      | USA      | Disponible              |       4.94 |              1.19 |       -1.42 |      6.39 |             0.96 | -3.19     |   48    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos.                         |
+|   rank | ticker   | name                         | market         | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                                    |
+|-------:|:---------|:-----------------------------|:---------------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:-----------------------------------------------------------------------------------------|
+|      1 | AMP.MI   | Amplifon                     | Italy          | Disponible              |       2.84 |              0.25 |        3.56 |      3.34 |             0.96 | N/A       |   58.89 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      2 | ADBE     | Adobe                        | USA            | Disponible              |       3.19 |              3.16 |       -6.33 |      4.41 |             0.71 | -0.95     |   58    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo alto.                                              |
+|      3 | PINS     | Pinterest                    | USA            | Disponible              |       4.03 |              1.54 |       -5.29 |      6.37 |             0.55 | N/A       |   57.78 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. gap no disponible.                                                  |
+|      4 | IAG.MC   | International Airlines Group | Spain          | Disponible              |       3.48 |              0.87 |        3.29 |      1.83 |             0.91 | N/A       |   55.56 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      5 | VOD.L    | Vodafone                     | United Kingdom | Disponible              |       2.68 |              0.19 |        8.26 |      2.21 |             0.92 | N/A       |   52.22 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      6 | AZO      | AutoZone                     | USA            | Disponible              |       3.67 |              1.75 |        0.17 |      3.4  |             0.92 | N/A       |   47.78 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos. gap no disponible.                         |
+|      7 | AAL.L    | Anglo American               | United Kingdom | Disponible              |       2.49 |              0.08 |       -2.73 |      3.41 |             0.93 | N/A       |   47.78 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      8 | CLNX.MC  | Cellnex Telecom              | Spain          | Disponible              |       3.32 |              0.26 |       -0.31 |      2.34 |             0.86 | N/A       |   46.67 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      9 | STLAM.MI | Stellantis                   | Italy          | Disponible              |       2.97 |              0.49 |       -3.34 |      5.45 |             0.72 | N/A       |   38.89 | Descartar        | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. gap no disponible.                          |
+|     10 | MONC.MI  | Moncler                      | Italy          | Disponible              |       2.24 |              0.23 |       -5.26 |      2.52 |             0.9  | N/A       |   37.78 | Descartar        | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
 
 ## Revisión manual antes de operar
 
