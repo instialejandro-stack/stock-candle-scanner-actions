@@ -1,30 +1,30 @@
 # Informe de candidatas intradía
 
-Fecha de generación: 2026-12-16 09:56:15 WET
+Fecha de generación: 2026-12-17 02:39:02 WET
 
 ## Resumen
 
 - Acciones analizadas: 10
 - Alta prioridad: 0
-- Media prioridad: 2
-- Baja prioridad: 6
+- Media prioridad: 3
+- Baja prioridad: 5
 - Descartar: 2
-- Mejor candidata: SHOP - Shopify - Score 60.0 - Clasificación Media prioridad
+- Mejor candidata: IDR.MC - Indra Sistemas - Score 66.0 - Clasificación Media prioridad
 - Revisión de noticias: Pendiente revisión manual
 - Disponibilidad Trade Republic: pendiente de validación manual salvo valores marcados como Disponible
 
-|   rank | ticker   | name                   | market   | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                                               |
-|-------:|:---------|:-----------------------|:---------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:----------------------------------------------------------------------------------------------------|
-|      1 | SHOP     | Shopify                | USA      | Disponible              |       1.85 |              1.41 |       11.71 |      5.28 |             0.53 | 3.53      |   60    | Media prioridad  | Pendiente revisión manual | cuerpo alcista reducido.                                                                            |
-|      2 | BSX      | Boston Scientific      | USA      | Disponible              |       1.57 |              1.13 |        2.17 |      3.46 |             0.56 | 1.31      |   60    | Media prioridad  | Pendiente revisión manual | cuerpo alcista reducido.                                                                            |
-|      3 | CDNS     | Cadence Design Systems | USA      | Disponible              |       2.25 |              1.12 |        5.38 |      4.28 |             0.6  | N/A       |   50    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. gap no disponible.                                                             |
-|      4 | CEG      | Constellation Energy   | USA      | Disponible              |       4.41 |              1.48 |       -3.1  |      4.63 |             0.71 | 1.99      |   50    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista.                                                                                |
-|      5 | PEP      | PepsiCo                | USA      | Disponible              |       2.39 |              1.53 |        0.84 |      1.95 |             0.93 | -1.66     |   48    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos.                                                       |
-|      6 | SNOW     | Snowflake              | USA      | Disponible              |       4.16 |              1.18 |       -1.57 |      6.68 |             0.56 | 2.83      |   47    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista.                                                                                |
-|      7 | KR       | Kroger                 | USA      | Disponible              |       1.86 |              1.05 |       -2.82 |      3.06 |             0.92 | -2.99     |   46    | Baja prioridad   | Pendiente revisión manual | cuerpo alcista reducido. cierre cerca de maximos.                                                   |
-|      8 | NOW      | ServiceNow             | USA      | Disponible              |       2.04 |              1.21 |       -6.59 |      5    |             0.87 | -0.76     |   46    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos.                                                       |
-|      9 | STX      | Seagate Technology     | USA      | Disponible              |       3.72 |              0.97 |        3.16 |      7.71 |             0.51 | N/A       |   41.11 | Descartar        | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. gap no disponible.                                     |
-|     10 | MDB      | MongoDB                | USA      | Disponible              |       1.77 |              0.96 |        0.09 |      6.82 |             0.35 | N/A       |   31.11 | Descartar        | Pendiente revisión manual | cuerpo alcista reducido. volumen relativo debil. cierre lejos del maximo diario. gap no disponible. |
+|   rank | ticker   | name                 | market      | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                                    |
+|-------:|:---------|:---------------------|:------------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:-----------------------------------------------------------------------------------------|
+|      1 | IDR.MC   | Indra Sistemas       | Spain       | Disponible              |       3.87 |              1.1  |        2.31 |      3.07 |             0.96 | -2.96     |   66    | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos.                                            |
+|      2 | DHR      | Danaher              | USA         | Disponible              |       4.17 |              1.43 |        0.26 |      2.43 |             0.96 | N/A       |   63.33 | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos. gap no disponible.                         |
+|      3 | FICO     | Fair Isaac           | USA         | Disponible              |       5.35 |              1.72 |        2.31 |      4.12 |             0.87 | N/A       |   61.11 | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos. gap no disponible.                         |
+|      4 | A        | Agilent Technologies | USA         | Disponible              |       3.77 |              1.09 |        0.37 |      2.27 |             0.94 | N/A       |   57.78 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos. gap no disponible.                         |
+|      5 | RAND.AS  | Randstad             | Netherlands | Disponible              |       4.83 |              1.48 |        1.03 |      2.13 |             0.87 | -2.77     |   57    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos.                                            |
+|      6 | SMCI     | Super Micro Computer | USA         | Disponible              |       5.98 |              0.94 |       -3.48 |      6.86 |             0.91 | N/A       |   50    | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      7 | TTD      | The Trade Desk       | USA         | Disponible              |       5.1  |              0.87 |       -7.97 |      5.85 |             0.86 | N/A       |   50    | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      8 | QCOM     | Qualcomm             | USA         | Disponible              |       4.32 |              1.23 |       -2.34 |      4.74 |             0.84 | N/A       |   47.78 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos. gap no disponible.                         |
+|      9 | ETSY     | Etsy                 | USA         | Disponible              |       4.51 |              1.1  |       -8.11 |      5    |             0.72 | N/A       |   44.44 | Descartar        | Pendiente revisión manual | buen cuerpo alcista. gap no disponible.                                                  |
+|     10 | HPQ      | HP                   | USA         | Disponible              |       3.88 |              0.93 |       -8.84 |      5.27 |             0.86 | N/A       |   42.22 | Descartar        | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
 
 ## Revisión manual antes de operar
 
