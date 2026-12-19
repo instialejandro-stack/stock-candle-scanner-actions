@@ -1,30 +1,30 @@
 # Informe de candidatas intradía
 
-Fecha de generación: 2026-12-18 01:38:08 WET
+Fecha de generación: 2026-12-19 01:29:34 WET
 
 ## Resumen
 
 - Acciones analizadas: 10
-- Alta prioridad: 0
-- Media prioridad: 2
-- Baja prioridad: 5
-- Descartar: 3
-- Mejor candidata: DHR - Danaher - Score 67.0 - Clasificación Media prioridad
+- Alta prioridad: 2
+- Media prioridad: 8
+- Baja prioridad: 0
+- Descartar: 0
+- Mejor candidata: AVGO - Broadcom - Score 80.0 - Clasificación Alta prioridad
 - Revisión de noticias: Pendiente revisión manual
 - Disponibilidad Trade Republic: pendiente de validación manual salvo valores marcados como Disponible
 
-|   rank | ticker   | name                 | market   | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                                    |
-|-------:|:---------|:---------------------|:---------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:-----------------------------------------------------------------------------------------|
-|      1 | DHR      | Danaher              | USA      | Disponible              |       4.17 |              1.43 |        0.26 |      2.43 |             0.96 | 1.52      |   67    | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos.                                            |
-|      2 | A        | Agilent Technologies | USA      | Disponible              |       3.77 |              1.09 |        0.37 |      2.27 |             0.94 | 0.87      |   62    | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos.                                            |
-|      3 | TTD      | The Trade Desk       | USA      | Disponible              |       5.1  |              0.87 |       -7.97 |      5.85 |             0.86 | 1.33      |   55    | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos.                    |
-|      4 | FICO     | Fair Isaac           | USA      | Disponible              |       5.35 |              1.72 |        2.31 |      4.12 |             0.87 | -3.8      |   55    | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                                            |
-|      5 | SMCI     | Super Micro Computer | USA      | Disponible              |       5.98 |              0.94 |       -3.48 |      6.86 |             0.91 | 7.42      |   50    | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos.                    |
-|      6 | QCOM     | Qualcomm             | USA      | Disponible              |       4.32 |              1.23 |       -2.34 |      4.74 |             0.84 | 5.33      |   48    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos.                                            |
-|      7 | MELI     | MercadoLibre         | USA      | Disponible              |       3.57 |              1.09 |       -2.98 |      3.55 |             0.76 | 1.88      |   45    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista.                                                                     |
-|      8 | ETSY     | Etsy                 | USA      | Disponible              |       4.51 |              1.1  |       -8.11 |      5    |             0.72 | -1.37     |   43    | Descartar        | Pendiente revisión manual | buen cuerpo alcista.                                                                     |
-|      9 | HPQ      | HP                   | USA      | Disponible              |       3.88 |              0.93 |       -8.84 |      5.27 |             0.86 | N/A       |   42.22 | Descartar        | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
-|     10 | UNH      | UnitedHealth         | USA      | Disponible              |       3.65 |              0.86 |       -5.78 |      2.71 |             0.74 | 2.84      |   41    | Descartar        | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil.                                             |
+|   rank | ticker   | name                   | market   | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                 |
+|-------:|:---------|:-----------------------|:---------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:----------------------------------------------------------------------|
+|      1 | AVGO     | Broadcom               | USA      | Disponible              |       5.17 |              1.24 |       20.58 |      4.8  |             0.97 | 0.68      |   80    | Alta prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                         |
+|      2 | AXON     | Axon Enterprise        | USA      | Disponible              |       6.49 |              1.15 |        7.6  |      4.76 |             0.89 | 6.32      |   75    | Alta prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                         |
+|      3 | ON       | ON Semiconductor       | USA      | Disponible              |       5.5  |              1.19 |       14.8  |      5.26 |             0.96 | 1.43      |   73    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                         |
+|      4 | HOOD     | Robinhood Markets      | USA      | Disponible              |       7.4  |              1.26 |        4.67 |      5.77 |             0.98 | 2.71      |   73    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                         |
+|      5 | MGM      | MGM Resorts            | USA      | Disponible              |       5.25 |              1.51 |        3.46 |      2.81 |             0.83 | -1.58     |   72    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                         |
+|      6 | SMCI     | Super Micro Computer   | USA      | Disponible              |       6.71 |              1.02 |       13.72 |      6.54 |             0.98 | 3.12      |   70    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                         |
+|      7 | MU       | Micron Technology      | USA      | Disponible              |       5.29 |              1.27 |       21.14 |      6.81 |             0.74 | -6.46     |   67    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista.                                                  |
+|      8 | INTC     | Intel                  | USA      | Disponible              |       6.66 |              1.09 |        9.97 |      5.95 |             0.94 | N/A       |   66.67 | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos. gap no disponible.      |
+|      9 | AMD      | Advanced Micro Devices | USA      | Disponible              |       7.21 |              0.92 |       24.48 |      6.31 |             0.94 | 1.45      |   65    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos. |
+|     10 | NVDA     | Nvidia                 | USA      | Disponible              |       5.64 |              1.18 |        9.72 |      5.64 |             0.91 | 2.9       |   65    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                         |
 
 ## Revisión manual antes de operar
 
