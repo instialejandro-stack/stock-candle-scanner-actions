@@ -1,30 +1,30 @@
 # Informe de candidatas intradía
 
-Fecha de generación: 2026-12-19 01:29:34 WET
+Fecha de generación: 2026-12-22 03:25:48 WET
 
 ## Resumen
 
 - Acciones analizadas: 10
-- Alta prioridad: 2
-- Media prioridad: 8
-- Baja prioridad: 0
+- Alta prioridad: 5
+- Media prioridad: 4
+- Baja prioridad: 1
 - Descartar: 0
-- Mejor candidata: AVGO - Broadcom - Score 80.0 - Clasificación Alta prioridad
+- Mejor candidata: IFX.DE - Infineon - Score 88.89 - Clasificación Alta prioridad
 - Revisión de noticias: Pendiente revisión manual
 - Disponibilidad Trade Republic: pendiente de validación manual salvo valores marcados como Disponible
 
-|   rank | ticker   | name                   | market   | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                 |
-|-------:|:---------|:-----------------------|:---------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:----------------------------------------------------------------------|
-|      1 | AVGO     | Broadcom               | USA      | Disponible              |       5.17 |              1.24 |       20.58 |      4.8  |             0.97 | 0.68      |   80    | Alta prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                         |
-|      2 | AXON     | Axon Enterprise        | USA      | Disponible              |       6.49 |              1.15 |        7.6  |      4.76 |             0.89 | 6.32      |   75    | Alta prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                         |
-|      3 | ON       | ON Semiconductor       | USA      | Disponible              |       5.5  |              1.19 |       14.8  |      5.26 |             0.96 | 1.43      |   73    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                         |
-|      4 | HOOD     | Robinhood Markets      | USA      | Disponible              |       7.4  |              1.26 |        4.67 |      5.77 |             0.98 | 2.71      |   73    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                         |
-|      5 | MGM      | MGM Resorts            | USA      | Disponible              |       5.25 |              1.51 |        3.46 |      2.81 |             0.83 | -1.58     |   72    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                         |
-|      6 | SMCI     | Super Micro Computer   | USA      | Disponible              |       6.71 |              1.02 |       13.72 |      6.54 |             0.98 | 3.12      |   70    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                         |
-|      7 | MU       | Micron Technology      | USA      | Disponible              |       5.29 |              1.27 |       21.14 |      6.81 |             0.74 | -6.46     |   67    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista.                                                  |
-|      8 | INTC     | Intel                  | USA      | Disponible              |       6.66 |              1.09 |        9.97 |      5.95 |             0.94 | N/A       |   66.67 | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos. gap no disponible.      |
-|      9 | AMD      | Advanced Micro Devices | USA      | Disponible              |       7.21 |              0.92 |       24.48 |      6.31 |             0.94 | 1.45      |   65    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos. |
-|     10 | NVDA     | Nvidia                 | USA      | Disponible              |       5.64 |              1.18 |        9.72 |      5.64 |             0.91 | 2.9       |   65    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                         |
+|   rank | ticker   | name              | market   | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                                   |
+|-------:|:---------|:------------------|:---------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:----------------------------------------------------------------------------------------|
+|      1 | IFX.DE   | Infineon          | Germany  | Disponible              |       5.26 |              2.14 |       10.1  |      3.83 |             1    | N/A       |   88.89 | Alta prioridad   | Pendiente revisión manual | fuerte vela alcista. volumen relativo alto. cierre cerca de maximos. gap no disponible. |
+|      2 | RIVN     | Rivian Automotive | USA      | Disponible              |       8.79 |              1.38 |       16.28 |      5.21 |             0.92 | N/A       |   77.78 | Alta prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos. gap no disponible.                        |
+|      3 | U        | Unity Software    | USA      | Disponible              |       5.11 |              1.81 |        9.02 |      5.79 |             0.75 | N/A       |   77.78 | Alta prioridad   | Pendiente revisión manual | fuerte vela alcista. gap no disponible.                                                 |
+|      4 | GM       | General Motors    | USA      | Disponible              |       5.63 |              1.34 |        9.89 |      3.45 |             0.9  | N/A       |   77.78 | Alta prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos. gap no disponible.                        |
+|      5 | RBLX     | Roblox            | USA      | Disponible              |       7.09 |              1.69 |       10.75 |      5.12 |             0.77 | -0.59     |   75    | Alta prioridad   | Pendiente revisión manual | fuerte vela alcista.                                                                    |
+|      6 | CAP.PA   | Capgemini         | France   | Disponible              |       3.98 |              2.17 |        2.36 |      3    |             0.92 | N/A       |   73.33 | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. volumen relativo alto. cierre cerca de maximos. gap no disponible. |
+|      7 | SHOP     | Shopify           | USA      | Disponible              |       4.04 |              1.34 |        5.74 |      5.09 |             0.93 | N/A       |   70    | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos. gap no disponible.                        |
+|      8 | F        | Ford Motor        | USA      | Disponible              |       4.43 |              1.15 |        7.94 |      3.53 |             0.9  | N/A       |   70    | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos. gap no disponible.                        |
+|      9 | CSGP     | CoStar Group      | USA      | Disponible              |       6.91 |              1.22 |        6.39 |      4.5  |             0.9  | N/A       |   66.67 | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos. gap no disponible.                        |
+|     10 | STLAM.MI | Stellantis        | Italy    | Disponible              |       4.53 |              1.41 |      -13.2  |      7.12 |             1    | 5.25      |   48    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos.                                           |
 
 ## Revisión manual antes de operar
 
