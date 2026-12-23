@@ -1,30 +1,30 @@
 # Informe de candidatas intradía
 
-Fecha de generación: 2026-12-22 03:25:48 WET
+Fecha de generación: 2026-12-23 02:41:44 WET
 
 ## Resumen
 
 - Acciones analizadas: 10
-- Alta prioridad: 5
-- Media prioridad: 4
+- Alta prioridad: 0
+- Media prioridad: 8
 - Baja prioridad: 1
-- Descartar: 0
-- Mejor candidata: IFX.DE - Infineon - Score 88.89 - Clasificación Alta prioridad
+- Descartar: 1
+- Mejor candidata: WLN.PA - Worldline - Score 80.0 - Clasificación Media prioridad
 - Revisión de noticias: Pendiente revisión manual
 - Disponibilidad Trade Republic: pendiente de validación manual salvo valores marcados como Disponible
 
-|   rank | ticker   | name              | market   | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                                   |
-|-------:|:---------|:------------------|:---------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:----------------------------------------------------------------------------------------|
-|      1 | IFX.DE   | Infineon          | Germany  | Disponible              |       5.26 |              2.14 |       10.1  |      3.83 |             1    | N/A       |   88.89 | Alta prioridad   | Pendiente revisión manual | fuerte vela alcista. volumen relativo alto. cierre cerca de maximos. gap no disponible. |
-|      2 | RIVN     | Rivian Automotive | USA      | Disponible              |       8.79 |              1.38 |       16.28 |      5.21 |             0.92 | N/A       |   77.78 | Alta prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos. gap no disponible.                        |
-|      3 | U        | Unity Software    | USA      | Disponible              |       5.11 |              1.81 |        9.02 |      5.79 |             0.75 | N/A       |   77.78 | Alta prioridad   | Pendiente revisión manual | fuerte vela alcista. gap no disponible.                                                 |
-|      4 | GM       | General Motors    | USA      | Disponible              |       5.63 |              1.34 |        9.89 |      3.45 |             0.9  | N/A       |   77.78 | Alta prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos. gap no disponible.                        |
-|      5 | RBLX     | Roblox            | USA      | Disponible              |       7.09 |              1.69 |       10.75 |      5.12 |             0.77 | -0.59     |   75    | Alta prioridad   | Pendiente revisión manual | fuerte vela alcista.                                                                    |
-|      6 | CAP.PA   | Capgemini         | France   | Disponible              |       3.98 |              2.17 |        2.36 |      3    |             0.92 | N/A       |   73.33 | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. volumen relativo alto. cierre cerca de maximos. gap no disponible. |
-|      7 | SHOP     | Shopify           | USA      | Disponible              |       4.04 |              1.34 |        5.74 |      5.09 |             0.93 | N/A       |   70    | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos. gap no disponible.                        |
-|      8 | F        | Ford Motor        | USA      | Disponible              |       4.43 |              1.15 |        7.94 |      3.53 |             0.9  | N/A       |   70    | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos. gap no disponible.                        |
-|      9 | CSGP     | CoStar Group      | USA      | Disponible              |       6.91 |              1.22 |        6.39 |      4.5  |             0.9  | N/A       |   66.67 | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos. gap no disponible.                        |
-|     10 | STLAM.MI | Stellantis        | Italy    | Disponible              |       4.53 |              1.41 |      -13.2  |      7.12 |             1    | 5.25      |   48    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos.                                           |
+|   rank | ticker   | name              | market   | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                                                                                            |
+|-------:|:---------|:------------------|:---------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------|
+|      1 | WLN.PA   | Worldline         | France   | Disponible              |       8.79 |              1.71 |       10.75 |      4.64 |             0.91 | 2.16      |   80    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos. Score alto, pero clasificacion limitada a Media prioridad por volumen medio inferior a 1.000.000.. |
+|      2 | GM       | General Motors    | USA      | Disponible              |       5.63 |              1.37 |        9.89 |      3.45 |             0.9  | -2.11     |   73    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                                                                                                    |
+|      3 | SHOP     | Shopify           | USA      | Disponible              |       4.04 |              1.34 |        5.74 |      5.09 |             0.93 | 1.11      |   73    | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos.                                                                                                    |
+|      4 | RBLX     | Roblox            | USA      | Disponible              |       7.09 |              1.69 |       10.75 |      5.12 |             0.77 | -3.37     |   72    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista.                                                                                                                             |
+|      5 | RIVN     | Rivian Automotive | USA      | Disponible              |       8.79 |              1.38 |       16.28 |      5.21 |             0.92 | -4.98     |   70    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                                                                                                    |
+|      6 | U        | Unity Software    | USA      | Disponible              |       5.11 |              1.81 |        9.02 |      5.79 |             0.75 | -4.62     |   70    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista.                                                                                                                             |
+|      7 | F        | Ford Motor        | USA      | Disponible              |       4.43 |              1.15 |        7.94 |      3.53 |             0.9  | N/A       |   70    | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos. gap no disponible.                                                                                 |
+|      8 | CSGP     | CoStar Group      | USA      | Disponible              |       6.91 |              1.23 |        6.39 |      4.5  |             0.9  | -2.96     |   63    | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos.                                                                                                    |
+|      9 | MTX.DE   | MTU Aero Engines  | Germany  | Disponible              |       4.9  |              1.78 |       -6.46 |      4.64 |             0.84 | 1.27      |   48    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos.                                                                                                    |
+|     10 | STLAM.MI | Stellantis        | Italy    | Disponible              |       4.18 |              0.91 |       -2.82 |      6.93 |             0.92 | N/A       |   42.22 | Descartar        | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible.                                                         |
 
 ## Revisión manual antes de operar
 
