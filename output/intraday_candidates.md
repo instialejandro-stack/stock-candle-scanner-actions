@@ -1,30 +1,30 @@
 # Informe de candidatas intradía
 
-Fecha de generación: 2026-12-26 02:29:50 WET
+Fecha de generación: 2026-12-29 04:19:18 WET
 
 ## Resumen
 
 - Acciones analizadas: 10
-- Alta prioridad: 0
-- Media prioridad: 1
-- Baja prioridad: 7
-- Descartar: 2
-- Mejor candidata: HPQ - HP - Score 61.11 - Clasificación Media prioridad
+- Alta prioridad: 1
+- Media prioridad: 0
+- Baja prioridad: 6
+- Descartar: 3
+- Mejor candidata: ENPH - Enphase Energy - Score 75.56 - Clasificación Alta prioridad
 - Revisión de noticias: Pendiente revisión manual
 - Disponibilidad Trade Republic: pendiente de validación manual salvo valores marcados como Disponible
 
-|   rank | ticker   | name              | market   | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                                    |
-|-------:|:---------|:------------------|:---------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:-----------------------------------------------------------------------------------------|
-|      1 | HPQ      | HP                | USA      | Disponible              |       3.42 |              0.5  |       13.66 |      3.88 |             0.73 | N/A       |   61.11 | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. gap no disponible.                          |
-|      2 | U        | Unity Software    | USA      | Disponible              |       3.99 |              0.48 |       12.92 |      5.59 |             0.93 | N/A       |   58.89 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
-|      3 | DELL     | Dell Technologies | USA      | Disponible              |       3.1  |              0.39 |        5.7  |      5.87 |             0.77 | N/A       |   58.89 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. gap no disponible.                          |
-|      4 | AXON     | Axon Enterprise   | USA      | Disponible              |       3.22 |              0.53 |        6.25 |      4.89 |             0.6  | N/A       |   58.89 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. gap no disponible.                          |
-|      5 | LYFT     | Lyft              | USA      | Disponible              |       3.18 |              0.56 |       11.36 |      4.25 |             0.81 | N/A       |   53.33 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
-|      6 | MSTR     | MicroStrategy     | USA      | Disponible              |       3.19 |              0.89 |       12.07 |      6.84 |             0.89 | -1.4      |   51    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos.                    |
-|      7 | GME      | GameStop          | USA      | Disponible              |       4.17 |              0.62 |        4.66 |      5.33 |             0.91 | N/A       |   47.78 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
-|      8 | LVS      | Las Vegas Sands   | USA      | Disponible              |       3.86 |              0.74 |        3.21 |      3.03 |             0.88 | N/A       |   47.78 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
-|      9 | KHC      | Kraft Heinz       | USA      | Disponible              |       2.76 |              0.34 |        4.55 |      2.85 |             0.94 | N/A       |   43.33 | Descartar        | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
-|     10 | WYNN     | Wynn Resorts      | USA      | Disponible              |       2.44 |              0.7  |       -1.56 |      3.01 |             0.8  | N/A       |   38.89 | Descartar        | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. gap no disponible.                          |
+|   rank | ticker   | name                | market      | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                                    |
+|-------:|:---------|:--------------------|:------------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:-----------------------------------------------------------------------------------------|
+|      1 | ENPH     | Enphase Energy      | USA         | Disponible              |       5.75 |              1.31 |        2.28 |      4.65 |             0.96 | N/A       |   75.56 | Alta prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos. gap no disponible.                         |
+|      2 | STX      | Seagate Technology  | USA         | Disponible              |       3.9  |              0.73 |       -1.15 |      5.62 |             0.97 | N/A       |   56.67 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      3 | LRCX     | Lam Research        | USA         | Disponible              |       5.14 |              0.77 |       -5.71 |      5.7  |             0.92 | N/A       |   55.56 | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      4 | INTC     | Intel               | USA         | Disponible              |       4.38 |              0.77 |       -0.61 |      5.31 |             0.89 | N/A       |   53.33 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      5 | LULU     | Lululemon Athletica | USA         | Disponible              |       3.45 |              0.74 |        9.29 |      4    |             0.93 | N/A       |   53.33 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      6 | ASML.AS  | ASML                | Netherlands | Disponible              |       4.34 |              0.55 |       -1.86 |      3.36 |             1    | N/A       |   51.11 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      7 | KLAC     | KLA                 | USA         | Disponible              |       3.38 |              0.58 |       -7.24 |      5.52 |             0.9  | N/A       |   47.78 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      8 | CPB      | Campbell Soup       | USA         | Disponible              |       3.5  |              0.99 |        7.04 |      3.45 |             0.72 | N/A       |   44.44 | Descartar        | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. gap no disponible.                          |
+|      9 | MU       | Micron Technology   | USA         | Disponible              |       2.82 |              0.64 |       -7.45 |      7.08 |             0.76 | N/A       |   44.44 | Descartar        | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. gap no disponible.                          |
+|     10 | AMAT     | Applied Materials   | USA         | Disponible              |       3.34 |              0.86 |       -7.39 |      5.63 |             0.81 | N/A       |   42.22 | Descartar        | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
 
 ## Revisión manual antes de operar
 
