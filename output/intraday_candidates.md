@@ -1,30 +1,30 @@
 # Informe de candidatas intradía
 
-Fecha de generación: 2026-12-29 04:19:18 WET
+Fecha de generación: 2026-12-30 02:53:46 WET
 
 ## Resumen
 
 - Acciones analizadas: 10
-- Alta prioridad: 1
-- Media prioridad: 0
-- Baja prioridad: 6
-- Descartar: 3
-- Mejor candidata: ENPH - Enphase Energy - Score 75.56 - Clasificación Alta prioridad
+- Alta prioridad: 0
+- Media prioridad: 6
+- Baja prioridad: 3
+- Descartar: 1
+- Mejor candidata: CSCO - Cisco Systems - Score 68.0 - Clasificación Media prioridad
 - Revisión de noticias: Pendiente revisión manual
 - Disponibilidad Trade Republic: pendiente de validación manual salvo valores marcados como Disponible
 
-|   rank | ticker   | name                | market      | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                                    |
-|-------:|:---------|:--------------------|:------------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:-----------------------------------------------------------------------------------------|
-|      1 | ENPH     | Enphase Energy      | USA         | Disponible              |       5.75 |              1.31 |        2.28 |      4.65 |             0.96 | N/A       |   75.56 | Alta prioridad   | Pendiente revisión manual | fuerte vela alcista. cierre cerca de maximos. gap no disponible.                         |
-|      2 | STX      | Seagate Technology  | USA         | Disponible              |       3.9  |              0.73 |       -1.15 |      5.62 |             0.97 | N/A       |   56.67 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
-|      3 | LRCX     | Lam Research        | USA         | Disponible              |       5.14 |              0.77 |       -5.71 |      5.7  |             0.92 | N/A       |   55.56 | Baja prioridad   | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
-|      4 | INTC     | Intel               | USA         | Disponible              |       4.38 |              0.77 |       -0.61 |      5.31 |             0.89 | N/A       |   53.33 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
-|      5 | LULU     | Lululemon Athletica | USA         | Disponible              |       3.45 |              0.74 |        9.29 |      4    |             0.93 | N/A       |   53.33 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
-|      6 | ASML.AS  | ASML                | Netherlands | Disponible              |       4.34 |              0.55 |       -1.86 |      3.36 |             1    | N/A       |   51.11 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
-|      7 | KLAC     | KLA                 | USA         | Disponible              |       3.38 |              0.58 |       -7.24 |      5.52 |             0.9  | N/A       |   47.78 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
-|      8 | CPB      | Campbell Soup       | USA         | Disponible              |       3.5  |              0.99 |        7.04 |      3.45 |             0.72 | N/A       |   44.44 | Descartar        | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. gap no disponible.                          |
-|      9 | MU       | Micron Technology   | USA         | Disponible              |       2.82 |              0.64 |       -7.45 |      7.08 |             0.76 | N/A       |   44.44 | Descartar        | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. gap no disponible.                          |
-|     10 | AMAT     | Applied Materials   | USA         | Disponible              |       3.34 |              0.86 |       -7.39 |      5.63 |             0.81 | N/A       |   42.22 | Descartar        | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|   rank | ticker   | name                        | market      | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                                    |
+|-------:|:---------|:----------------------------|:------------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:-----------------------------------------------------------------------------------------|
+|      1 | CSCO     | Cisco Systems               | USA         | Disponible              |       2.34 |              0.68 |        2.62 |      3.24 |             0.91 | 0.64      |   68    | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos.                    |
+|      2 | OKTA     | Okta                        | USA         | Disponible              |       3.35 |              0.74 |        8.15 |      4.53 |             0.9  | 1.03      |   68    | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos.                    |
+|      3 | MRNA     | Moderna                     | USA         | Disponible              |       6.67 |              0.89 |        2.17 |      7.81 |             0.88 | N/A       |   66.67 | Media prioridad  | Pendiente revisión manual | fuerte vela alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      4 | WLN.PA   | Worldline                   | France      | Disponible              |       2.32 |              0.61 |       13.67 |      4.14 |             0.88 | 3.34      |   61    | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos.                    |
+|      5 | VLO      | Valero Energy               | USA         | Disponible              |       2.6  |              0.74 |        4.63 |      2.89 |             0.93 | N/A       |   60    | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      6 | PSX      | Phillips 66                 | USA         | Disponible              |       2.65 |              0.56 |        5.33 |      2.56 |             0.92 | N/A       |   60    | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      7 | MPC      | Marathon Petroleum          | USA         | Disponible              |       2.52 |              0.53 |        3.88 |      2.93 |             0.9  | N/A       |   57.78 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      8 | ASML.AS  | ASML                        | Netherlands | Disponible              |       4.34 |              0.55 |       -1.86 |      3.36 |             1    | N/A       |   51.11 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      9 | BESI.AS  | BE Semiconductor Industries | Netherlands | Disponible              |       2.74 |              0.72 |       -2.4  |      3.33 |             0.89 | N/A       |   51.11 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|     10 | ASM.AS   | ASM International           | Netherlands | Disponible              |       2.28 |              0.48 |       -3.59 |      3.45 |             0.82 | -0.57     |   41    | Descartar        | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos.                    |
 
 ## Revisión manual antes de operar
 
