@@ -1,30 +1,30 @@
 # Informe de candidatas intradía
 
-Fecha de generación: 2026-12-31 02:53:24 WET
+Fecha de generación: 2027-01-01 03:00:10 WET
 
 ## Resumen
 
 - Acciones analizadas: 10
 - Alta prioridad: 0
-- Media prioridad: 2
-- Baja prioridad: 7
+- Media prioridad: 0
+- Baja prioridad: 9
 - Descartar: 1
-- Mejor candidata: WLN.PA - Worldline - Score 68.0 - Clasificación Media prioridad
+- Mejor candidata: SNOW - Snowflake - Score 55.56 - Clasificación Baja prioridad
 - Revisión de noticias: Pendiente revisión manual
 - Disponibilidad Trade Republic: pendiente de validación manual salvo valores marcados como Disponible
 
-|   rank | ticker   | name             | market   | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                                        |
-|-------:|:---------|:-----------------|:---------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:---------------------------------------------------------------------------------------------|
-|      1 | WLN.PA   | Worldline        | France   | Disponible              |       3.15 |              1    |        7.14 |      3.85 |             0.94 | 1.67      |   68    | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. cierre cerca de maximos.                                                |
-|      2 | OKTA     | Okta             | USA      | Disponible              |       2.41 |              1.62 |       12.44 |      4.5  |             0.38 | 1.62      |   66    | Media prioridad  | Pendiente revisión manual | buen cuerpo alcista. cierre lejos del maximo diario.                                         |
-|      3 | PLTR     | Palantir         | USA      | Disponible              |       1.35 |              1.22 |        3.48 |      3.4  |             0.59 | N/A       |   57.78 | Baja prioridad   | Pendiente revisión manual | cuerpo alcista reducido. gap no disponible.                                                  |
-|      4 | MRNA     | Moderna          | USA      | Disponible              |       3.01 |              0.75 |        4.24 |      7.31 |             0.61 | N/A       |   55.56 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. gap no disponible.                              |
-|      5 | IOT      | Samsara          | USA      | Disponible              |       1.9  |              0.7  |        3.03 |      3.58 |             0.8  | N/A       |   55.56 | Baja prioridad   | Pendiente revisión manual | cuerpo alcista reducido. volumen relativo debil. gap no disponible.                          |
-|      6 | ENI.MI   | Eni              | Italy    | Disponible              |       1.74 |              0.68 |        6.14 |      2.18 |             1    | N/A       |   54.44 | Baja prioridad   | Pendiente revisión manual | cuerpo alcista reducido. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
-|      7 | NOC      | Northrop Grumman | USA      | Disponible              |       1.34 |              0.76 |        1.79 |      2.31 |             0.93 | N/A       |   48.89 | Baja prioridad   | Pendiente revisión manual | cuerpo alcista reducido. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
-|      8 | DOCU     | DocuSign         | USA      | Disponible              |       1.43 |              0.48 |        2.23 |      2.96 |             0.72 | N/A       |   45.56 | Baja prioridad   | Pendiente revisión manual | cuerpo alcista reducido. volumen relativo debil. gap no disponible.                          |
-|      9 | GRF.MC   | Grifols          | Spain    | Disponible              |       1.9  |              0.59 |        4.85 |      1.85 |             0.95 | 1.18      |   45    | Baja prioridad   | Pendiente revisión manual | cuerpo alcista reducido. volumen relativo debil. cierre cerca de maximos.                    |
-|     10 | LMT      | Lockheed Martin  | USA      | Disponible              |       1.43 |              0.96 |        3.18 |      1.94 |             0.84 | N/A       |   44.44 | Descartar        | Pendiente revisión manual | cuerpo alcista reducido. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|   rank | ticker   | name                         | market   | trade_republic_status   |   body_pct |   relative_volume |   return_5d |   atr_pct |   close_position | gap_pct   |   score | classification   | news_check                | notes                                                                                        |
+|-------:|:---------|:-----------------------------|:---------|:------------------------|-----------:|------------------:|------------:|----------:|-----------------:|:----------|--------:|:-----------------|:--------------------------|:---------------------------------------------------------------------------------------------|
+|      1 | SNOW     | Snowflake                    | USA      | Disponible              |       1.3  |              0.68 |        6.78 |      3.47 |             0.64 | N/A       |   55.56 | Baja prioridad   | Pendiente revisión manual | cuerpo alcista reducido. volumen relativo debil. gap no disponible.                          |
+|      2 | ETSY     | Etsy                         | USA      | Disponible              |       2.94 |              0.96 |       -5.27 |      4.25 |             0.86 | 0.51      |   48    | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos.                        |
+|      3 | TTD      | The Trade Desk               | USA      | Disponible              |       2.9  |              0.82 |       -3.26 |      4.43 |             0.93 | N/A       |   47.78 | Baja prioridad   | Pendiente revisión manual | buen cuerpo alcista. volumen relativo debil. cierre cerca de maximos. gap no disponible.     |
+|      4 | LULU     | Lululemon Athletica          | USA      | Disponible              |       1.76 |              0.62 |        3.34 |      3.17 |             0.96 | N/A       |   47.78 | Baja prioridad   | Pendiente revisión manual | cuerpo alcista reducido. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      5 | ACN      | Accenture                    | USA      | Disponible              |       1.57 |              0.49 |        4.53 |      3.45 |             0.92 | N/A       |   47.78 | Baja prioridad   | Pendiente revisión manual | cuerpo alcista reducido. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      6 | WLN.PA   | Worldline                    | France   | Disponible              |       1.58 |              0.71 |        6.63 |      3.82 |             0.53 | N/A       |   46.67 | Baja prioridad   | Pendiente revisión manual | cuerpo alcista reducido. volumen relativo debil. gap no disponible.                          |
+|      7 | BSX      | Boston Scientific            | USA      | Disponible              |       1.53 |              0.59 |       -1.35 |      2.58 |             0.99 | N/A       |   46.67 | Baja prioridad   | Pendiente revisión manual | cuerpo alcista reducido. volumen relativo debil. cierre cerca de maximos. gap no disponible. |
+|      8 | DASH     | DoorDash                     | USA      | Disponible              |       1.23 |              1    |       -0.72 |      2.67 |             0.87 | N/A       |   46.67 | Baja prioridad   | Pendiente revisión manual | cuerpo alcista reducido. cierre cerca de maximos. gap no disponible.                         |
+|      9 | IAG.MC   | International Airlines Group | Spain    | Disponible              |       1.46 |              0.89 |        1.95 |      1.75 |             0.8  | -0.79     |   46    | Baja prioridad   | Pendiente revisión manual | cuerpo alcista reducido. volumen relativo debil. cierre cerca de maximos.                    |
+|     10 | LYFT     | Lyft                         | USA      | Disponible              |       1.44 |              0.6  |       -0.58 |      3.63 |             0.76 | -1.26     |   38    | Descartar        | Pendiente revisión manual | cuerpo alcista reducido. volumen relativo debil.                                             |
 
 ## Revisión manual antes de operar
 
